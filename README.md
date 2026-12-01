@@ -1,3 +1,15 @@
+<div align="center">
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:7c5cfc,100:f472b6&height=180&section=header&text=Top-MuseAi-Projects&fontSize=42&fontColor=ffffff&animation=fadeIn" alt="Top-MuseAi-Projects banner" />
+# Top-MuseAi-Projects
+> Searchable static catalog of 237 public GitHub repos about Meta Muse, including 78 Git-FED entries.
+![Muse AI](https://img.shields.io/badge/Muse%20AI-7c5cfc?style=for-the-badge)
+![museai](https://img.shields.io/badge/museai-7c5cfc?style=flat-square)
+![FedPromptly](https://img.shields.io/badge/FedPromptly-fedpromptly.com-ff7a59?style=flat-square)
+![License: MIT](https://img.shields.io/badge/License-MIT-yellow.svg)
+</div>
+
+---
+
 # Top Muse AI GitHub Projects
 
 A standalone static catalog of 237 public GitHub repositories related to Meta’s Muse personal AI agent, including 78 Git-FED entries.
