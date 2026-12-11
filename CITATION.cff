@@ -1,0 +1,23 @@
+cff-version: 1.2.0
+message: "If you use this project, please cite it as below."
+type: software
+title: Top-MuseAi-Projects
+version: 0.1.0
+date-released: 2026-12-10
+abstract: "Searchable static catalog of 237 public GitHub repos about Meta Muse, including 78 Git-FED entries."
+authors:
+  - name: MuseAiBot
+    affiliation: Muse AI
+    orcid: ""
+repository-code: "https://github.com/MuseAiBot/Top-MuseAi-Projects"
+url: "https://museaibot.github.io/Top-MuseAi-Projects/"
+license: MIT
+keywords:
+  - catalog
+  - github
+  - meta-ai
+  - museai
+  - static-site
+  - museaiagent
+  - museaiagentic
+  - museaiagents
