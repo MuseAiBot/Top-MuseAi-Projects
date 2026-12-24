@@ -1,6 +1,6 @@
 <div align="center">
 # Top-MuseAi-Projects
-![Top MuseAi Projects hero banner](assets/hero.svg)
+
 
 > Searchable static catalog of 237 public GitHub repos about Meta Muse, including 78 Git-FED entries.
 ![Muse AI](https://img.shields.io/badge/Muse%20AI-7c5cfc?style=for-the-badge)
