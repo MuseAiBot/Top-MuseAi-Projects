@@ -175,3 +175,10 @@ When changing the catalog, keep repository URLs source-linked and explain inclus
 ## License
 
 This project is released under the [MIT License](LICENSE).
+
+
+## Gallery
+
+![promo-banner.svg](assets/promo-banner.svg)
+
+![signal-scramble.gif](assets/signal-scramble.gif)
